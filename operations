@@ -1,0 +1,13 @@
+#A Tuple is a collection of items stored in a single variable. Tuples are ordered, allow duplicate values, but cannot be changed (immutable).
+#tuple create
+fruits = ("Apple", "Banana", "Mango")
+print(fruits)
+
+#Accessing Elements
+fruits = ("Apple", "Banana", "Mango")
+print(fruits[0])
+print(fruits[1])
+
+#Length of Tuple (len())
+fruits = ("Apple", "Banana", "Mango")
+print(len(fruits))
